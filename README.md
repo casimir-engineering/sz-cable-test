@@ -6,7 +6,7 @@ A small Mac app that shows what a USB-C cable says it can do, then checks whethe
 
 Apple Silicon · macOS 14+ · Signed and notarized
 
-![SZ Cable Test showing a cable that passed at 80 Gb/s](docs/screenshot.png)
+<img src="docs/screenshot.png" width="360" alt="SZ Cable Test showing a cable that passed at 80 Gb/s">
 
 - **What the cable claims.** Plug it in and see its advertised speed and power, type, length, maker and certification number. Open **Every field the cable can report** for the rest, blank ones included, each with its raw value.
 - **What it really does.** Plug both ends into your Mac and press **Start test**. The app sends data from one port to the other and finds the best speed with nothing lost, each way and both ways at once, then checks that the data arrives intact. It takes 1 to 2 minutes.
